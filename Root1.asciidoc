@@ -1,1 +1,1 @@
-Tis is RootPage1 of MyWiki
+This is RootPage1 of MyWiki
