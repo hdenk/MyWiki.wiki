@@ -1,3 +1,3 @@
 Welcome to the MyWiki wiki!
 
-[Notes on Clojure](ClojureNotes)
+[[Notes on Clojure|ClojureNotes]]
