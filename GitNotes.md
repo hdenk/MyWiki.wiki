@@ -10,10 +10,8 @@ Notizen zu Git.
 
 You can do it without the `--` , but if the filename looks like a branch or tag (or other revision identifier), it may get confused, so using `--` is best.
 
-
-
-`git reset`
-
-    preformatted
-    huhu
-normal again
+    git checkout v1.2.3 -- filename         # tag v1.2.3
+    git checkout stable -- filename         # stable branch
+    git checkout origin/master -- filename  # upstream master
+    git checkout HEAD -- filename           # the version from the most recent commit
+    git checkout HEAD^ -- filename          # the version before the most recent commit
