@@ -1,0 +1,3 @@
+# GitNotes
+
+Notizen zu Git.
