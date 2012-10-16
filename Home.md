@@ -1,3 +1,5 @@
-Welcome to the MyWiki wiki!
+# IndexPage
 
+[[Notes on Git|GitNotes]]
 [[Notes on Clojure|ClojureNotes]]
+[[Notes on Python|PythonNotes]]
