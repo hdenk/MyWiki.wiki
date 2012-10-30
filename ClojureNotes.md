@@ -10,3 +10,11 @@ Notes on Clojure.
 
 Use earmuffs only for things intended for rebinding. Don't use a special notation for constants; everything is assumed a constant unless specified otherwise.
 
+### rules for collection access-syntax
+
+Use keyword-first syntax to access properties on objects: 
+    (:property object-like-map)
+
+Use collection-first syntax to extract values from a collection (or use get if the collection might be nil). 
+    (collection-like-map key)
+    (get collection-like-map key)
