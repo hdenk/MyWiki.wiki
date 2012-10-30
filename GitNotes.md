@@ -17,8 +17,7 @@ You can do it without the `--` , but if the filename looks like a branch or tag 
     git checkout HEAD^ -- filename          # the version before the most recent commit
 
 ### Remove File(s) from staging index
- 8 down vote
-	
+ 	
     git rm --cached FILE
 
     git rm -r --cached CVS */CVS
