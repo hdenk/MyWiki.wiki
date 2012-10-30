@@ -2,6 +2,8 @@
 
 Notes on Clojure.
 
+## Sonstiges
+
 [[Coding Standards|http://dev.clojure.org/display/design/Library+Coding+Standards]]
 
 Use of earmuffs
