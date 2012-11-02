@@ -1,6 +1,6 @@
 # Notes on Clojure
 
-Notes on Clojure.
+Notizen über Clojure.
 
 ## Sonstiges
 
@@ -20,3 +20,12 @@ Use collection-first syntax to extract values from a collection (or use get if t
  
     (collection-like-map key)
     (get collection-like-map key)
+
+### Unit Testing in Clojure
+
+http://nakkaya.com/2009/11/18/unit-testing-in-clojure/
+
+siehe auch Mark Volkmanns Dokumentation
+
+
+
