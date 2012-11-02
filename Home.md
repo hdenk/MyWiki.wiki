@@ -1,7 +1,7 @@
 # IndexSeite
 
-* [[Notizen zu Git|GitNotes]]
-* [[Notizen zu Clojure|ClojureNotes]]
-* [[Notizen zu Python|PythonNotes]]
+* [[GitNotes|GitNotes]]
+* [[ClojureNotes|ClojureNotes]]
+* [[PythonNotes|PythonNotes]]
 
 * [[RestructuredTextSample]]
