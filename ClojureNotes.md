@@ -1,6 +1,6 @@
 # Notes on Clojure
 
-Notizen über Clojure.
+Notes on Clojure.
 
 ## Sonstiges
 
