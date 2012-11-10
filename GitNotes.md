@@ -21,3 +21,11 @@ You can do it without the `--` , but if the filename looks like a branch or tag 
     git rm --cached FILE
 
     git rm -r --cached CVS */CVS
+
+### Reset to State before the last Commit
+    
+    git reset --soft HEAD^
+
+forgot something in your last commit? That's easy to fix. Undo your last
+commit, but keep the changes in the staging area for editing.
+ 
