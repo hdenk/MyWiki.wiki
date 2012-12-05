@@ -22,6 +22,13 @@ You can do it without the `--` , but if the filename looks like a branch or tag 
 
     git rm -r --cached CVS */CVS
 
+### Reset to State before the last Commit
+    
+    git reset --soft HEAD^
+
+forgot something in your last commit? That's easy to fix. Undo your last
+commit, but keep the changes in the staging area for editing.
+
 ### How to preview git-pull
 
     git fetch
@@ -32,10 +39,4 @@ After doing a git fetch, do a git log HEAD..origin to show the log entries betwe
 
 There normally isn't any need to undo a fetch, because doing a fetch only updates the remote branch and none of your branches. If you're not prepared to do a pull and merge in all the remote commits, you can use git cherry-pick to accept only the specific remote commits you want. Later, when you're ready to get everything, a git pull will merge in the rest of the commits.
 
-### Reset to State before the last Commit
-    
-    git reset --soft HEAD^
-
-forgot something in your last commit? That's easy to fix. Undo your last
-commit, but keep the changes in the staging area for editing.
  
