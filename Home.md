@@ -5,5 +5,5 @@
 * [[ClojureNotes|ClojureNotes]]
 * [[PythonNotes|PythonNotes]]
 * [[LogicProgrammingNotes|LogicProgrammingNotes]]
+* [[BookNotes|BookNotes]]
 
-* [[RestructuredTextSample]]
