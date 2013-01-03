@@ -1,9 +1,11 @@
 # IndexSeite
 
-* [[GitNotes|GitNotes]]
-* [[VimNotes|VimNotes]]
-* [[ClojureNotes|ClojureNotes]]
-* [[PythonNotes|PythonNotes]]
-* [[LogicProgrammingNotes|LogicProgrammingNotes]]
 * [[BookNotes|BookNotes]]
+* [[ClojureNotes|ClojureNotes]]
+* [[GitNotes|GitNotes]]
+* [[LogicProgrammingNotes|LogicProgrammingNotes]]
+* [[PythonNotes|PythonNotes]]
+* [[VimNotes|VimNotes]]
+
+* [[OtherNotes|OtherNotes]]
 
