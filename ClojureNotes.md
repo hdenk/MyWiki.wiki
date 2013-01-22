@@ -19,11 +19,13 @@ Use earmuffs only for things intended for rebinding. Don't use a special notatio
 Use keyword-first syntax to access properties on objects: 
 
     (:property object-like-map)
+    (:property object-like-map default-value) 
 
 Use collection-first syntax to extract values from a collection (or use get if the collection might be nil).
  
     (collection-like-map key)
     (get collection-like-map key)
+    (get collection-like-map key default-value)
 
 ### Unit Testing in Clojure
 
@@ -31,5 +33,17 @@ http://nakkaya.com/2009/11/18/unit-testing-in-clojure/
 
 siehe auch Mark Volkmanns Dokumentation
 
+### update a map atom
 
+(defn apply-values 
+  "Applies f to every value in m and passes f zero or more args"
+  [m f & args]
+  (reduce (fn [accum [k v]]
+               (assoc accum k (apply f v args))
+              {}
+              m))
+
+and then:
+
+(swap! *game-objects* apply-values update-object)
 
