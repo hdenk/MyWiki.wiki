@@ -43,7 +43,15 @@ siehe auch Mark Volkmanns Dokumentation
           {}
           m))
 
-and then:
-
     (swap! *game-objects* apply-values update-object)
+
+oder
+
+    (swap! game-objects (fn [objects] (reduce-kv #(assoc % %2 (update-object %3)) {} objects) ))
+
+Which also has the benefit of being safe, unlike any reset!-based update.
+
+oder 
+
+    (swap! game-objects (fn [objects] (into {} (for [[k v] objects] [k (apply f v args)])))
 
