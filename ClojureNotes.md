@@ -35,15 +35,15 @@ siehe auch Mark Volkmanns Dokumentation
 
 ### update a map atom
 
-(defn apply-values 
-  "Applies f to every value in m and passes f zero or more args"
-  [m f & args]
-  (reduce (fn [accum [k v]]
-               (assoc accum k (apply f v args))
-              {}
-              m))
+    (defn apply-values 
+      "Applies f to every value in m and passes f zero or more args"
+      [m f & args]
+        (reduce (fn [accum [k v]]
+          (assoc accum k (apply f v args))
+          {}
+          m))
 
 and then:
 
-(swap! *game-objects* apply-values update-object)
+    (swap! *game-objects* apply-values update-object)
 
