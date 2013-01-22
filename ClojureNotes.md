@@ -33,7 +33,7 @@ http://nakkaya.com/2009/11/18/unit-testing-in-clojure/
 
 siehe auch Mark Volkmanns Dokumentation
 
-### update a map atom
+### Update a map atom
 
     (defn apply-values 
       "Applies f to every value in m and passes f zero or more args"
