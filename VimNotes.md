@@ -1,5 +1,8 @@
 # Notes on Vim
 
+[Vim Keymap](https://github.com/Gonzih/vim-keymap/blob/master/keymap.md)
+
+
 ### Reload .vimrc
     
     :source $MYVIMRC
