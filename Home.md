@@ -10,6 +10,7 @@ Verschiedene Notizen in Wiki-Form. Derzeit rudimentär und ungeordnet. Github sc
 * [[MusicNotes|MusicNotes]]
 * [[PythonNotes|PythonNotes]]
 * [[VimNotes|VimNotes]]
+* [[WebDesignNotes|WebDesignNotes]]
 
 * [[OtherNotes|OtherNotes]]
 
