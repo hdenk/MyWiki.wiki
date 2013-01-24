@@ -6,7 +6,7 @@ Notes on Clojure.
 
 [[Coding Standards|http://dev.clojure.org/display/design/Library+Coding+Standards]]
 
-### 1.3 Improvements for Records and Types ###
+### Improvements for Records and Types ###
 
 [[defrecord+improvements|http://dev.clojure.org/display/design/defrecord+improvements]]
 
@@ -55,3 +55,19 @@ oder
 
     (swap! game-objects (fn [objects] (into {} (for [[k v] objects] [k (apply f v args)])))
 
+### Calling Convention Benchmarks
+
+Just for fun and possibly to give us some facts to inform API design decisions, I wrote some micro-benchmarks using Hugo Duncan's excellent Criterium library to test the performance of different method calling conventions.
+
+It's an artificial micro-benchmark clearly, so usual caveats apply.
+- https://github.com/mikera/matrix-api/blob/master/src/test/clojure/core/matrix/calling_benchmark.clj
+
+Preliminary conclusions:
+- Primitive functions and Java interface calls using primitives are fastest (around 2 ns)
+- Boxed regular functions, boxed Java interface calls and pre-defined protocol calls are next (around 8ns)
+- Protocol calls that have been extended are a bit slower, but still pretty fast (around 14 ns)
+- A multi-method that dispatches on class is quite a bit slower  (around 90 ns)
+- A multi-method that double-dispatches on [(class a) (class b)] is *much* slower (around 230 ns)
+- Reflection really sucks..... (9000 ns)
+
+My takeaway from all this is that we are right to focus on using protocols as the primary dispatch mechanism.
