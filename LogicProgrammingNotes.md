@@ -2,7 +2,7 @@ Notes on Logic Programming
 
 ### Sonstiges
 
-[Solving Sudoku with cor.logic](http://dosync.posterous.com/friendlier-shorter)
+[Solving Sudoku with core.logic](http://dosync.posterous.com/friendlier-shorter)
 
 [Some core.logic graph code ](http://martinsprogrammingblog.blogspot.de/2012/09/some-corelogic-graph-code.html)
 
