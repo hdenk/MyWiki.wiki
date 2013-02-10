@@ -32,9 +32,54 @@ The generated project has a few basics set up beyond the bare Compojure defaults
 
 Use a Procfile, a text file in the root directory of your application, to explicitly declare what command should be executed to start a [web dyno](http://devcenter.heroku.com/articles/dynos).
 
+    web: lein with-profile production trampoline run -m demo.web $PORT
+
+Start your application locally using Foreman
+
+    foreman start
+
+Create the app:
+
+    $ heroku create
+    Creating glowing-snow-27... done
+    Created http://glowing-snow-27.herokuapp.com/ | git@heroku.com:glowing-snow-27.git
+    Git remote heroku added
+
+*Deploy your application to Heroku*
+
+$ git push heroku master
+Counting objects: 7, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (7/7), 710 bytes, done.
+Total 7 (delta 0), reused 0 (delta 0)
+
+Your app will come up on port 5000. Hit it with curl or a web browser, then Ctrl-C to exit.
+
+You can now instruct Heroku to execute a process type. Heroku does this by running the associated command in a dyno. Let’s ensure we have one dyno running the web process type:
+
+    $ heroku ps:scale web=1
+
+You can check the state of the app’s dynos. The heroku ps command lists the running dynos of your application:
+
+    $ heroku ps
+    === web: `lein trampoline run -m demo.web`
+    web.1: up for 5s
+
+Visit the app in our browser with heroku open.    
+
+    $ heroku open
+    Opening glowing-snow-27... done
+
+*Dyno idling and scaling*
+
+Having only a single web dyno running will result in Heroku periodically idling the dyno after a period of inactivity. This causes a delay of a few seconds for the first request after idling. Subsequent requests will perform normally.
+
+To avoid this, you can scale to more than one web dyno. For example:
+
 ## Begriffe
 
-*Dynos*
+*Dyno*
 
 A dyno, the basic unit of composition on Heroku, is a lightweight container running a single user-specified command. You can think of it as a virtualized unix container—it can run any command that makes sense given the default environment in that container (what we supply in the Cedar stack), and in your slug (which will be based on your code and language run times).
 
