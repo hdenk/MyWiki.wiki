@@ -23,3 +23,11 @@ Use [Leiningen Template](http://github.com/technomancy/lein-heroku/tree/master/l
     $ git commit -m "Initial commit"
     $ git push heroku master
     $ curl http://myapp.herokuapp.com
+
+The generated project has a few basics set up beyond the bare Compojure defaults:
+* Cookie-backed session store
+* Stack traces when in development
+* Environment-based config via environ
+* HTTP-based REPL debugging via drawbridge
+
+Use a Procfile, a text file in the root directory of your application, to explicitly declare what command should be executed to start a [web dyno](http://devcenter.heroku.com/articles/dynos).
