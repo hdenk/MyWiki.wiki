@@ -119,6 +119,10 @@ Slugs are compressed and pre-packaged copies of your application optimized for l
 
 ## Links
 
-[Getting Started with Clojure on Heroku](https://devcenter.heroku.com/articles/clojure#deploy-your-application-to-heroku)
+[Getting Started with Clojure on Heroku](http://devcenter.heroku.com/articles/clojure#deploy-your-application-to-heroku)
 
-[Building a Database-Backed Clojure Web Application](https://devcenter.heroku.com/articles/clojure-web-application)
+[Building a Database-Backed Clojure Web Application](http://devcenter.heroku.com/articles/clojure-web-application)
+
+[Configuration and Config Vars](http://devcenter.heroku.com/articles/config-vars)
+
+[Choosing the Right Heroku Postgres Plan](https://devcenter.heroku.com/articles/heroku-postgres-plans#starter-tier)
