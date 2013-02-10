@@ -116,3 +116,9 @@ A stack is a complete deployment environment including the base operating system
 *Slug*
 
 Slugs are compressed and pre-packaged copies of your application optimized for lightning-fast distribution across the dyno manifold.
+
+## Links
+
+[Getting Started with Clojure on Heroku](https://devcenter.heroku.com/articles/clojure#deploy-your-application-to-heroku)
+
+[Building a Database-Backed Clojure Web Application](https://devcenter.heroku.com/articles/clojure-web-application)
