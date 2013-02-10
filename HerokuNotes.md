@@ -31,3 +31,17 @@ The generated project has a few basics set up beyond the bare Compojure defaults
 * HTTP-based REPL debugging via drawbridge
 
 Use a Procfile, a text file in the root directory of your application, to explicitly declare what command should be executed to start a [web dyno](http://devcenter.heroku.com/articles/dynos).
+
+## Begriffe
+
+*Dynos*
+
+A dyno, the basic unit of composition on Heroku, is a lightweight container running a single user-specified command. You can think of it as a virtualized unix container—it can run any command that makes sense given the default environment in that container (what we supply in the Cedar stack), and in your slug (which will be based on your code and language run times).
+
+*Stack*
+
+A stack is a complete deployment environment including the base operating system, the language runtime and associated libraries. Available Stacks (02/2013) are 1. Celadon Cedar = Ubuntu 10.04, 2. Badious Bamboo = Debian Lenny 5.0
+
+*Slug*
+
+Slugs are compressed and pre-packaged copies of your application optimized for lightning-fast distribution across the dyno manifold.
