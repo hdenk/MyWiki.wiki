@@ -2,6 +2,10 @@
 
 Notizen und Links zu Heroku.
 
+## CLI Usage
+
+[CLI Usage](https://devcenter.heroku.com/articles/using-the-cli)
+
 ## Clojure Webapp on Heroku
 
 Read and understand the [Clojure getting started](http://devcenter.heroku.com/articles/clojure) article.
@@ -76,6 +80,28 @@ Visit the app in our browser with heroku open.
 Having only a single web dyno running will result in Heroku periodically idling the dyno after a period of inactivity. This causes a delay of a few seconds for the first request after idling. Subsequent requests will perform normally.
 
 To avoid this, you can scale to more than one web dyno. For example:
+
+    $ heroku ps:scale web=2
+
+but this exceeds the number of free dyno-hours per month (750) 
+
+*View the logs*
+
+    $ heroku logs
+
+*Console*
+
+    $ heroku run lein repl
+
+*One-off scripts*
+
+You can run a one-off Clojure script attached to the terminal as long as the script exists in your deployed app. 
+
+*Using a SQL database*
+
+If you do need a SQL database for your app, request one explicitly:
+
+heroku addons:add heroku-postgresql:dev
 
 ## Begriffe
 
