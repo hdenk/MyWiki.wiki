@@ -6,6 +6,7 @@ Verschiedene Notizen in Wiki-Form. Derzeit rudimentär und ungeordnet. Github sc
 * [[ClojureNotes|ClojureNotes]]
 * [[EnliveNotes|EnliveNotes]]
 * [[GitNotes|GitNotes]]
+* [[HerokuNotes|HerokuNotes]]
 * [[LogicProgrammingNotes|LogicProgrammingNotes]]
 * [[MusicNotes|MusicNotes]]
 * [[PythonNotes|PythonNotes]]
