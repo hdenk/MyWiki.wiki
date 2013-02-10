@@ -11,6 +11,7 @@ Verschiedene Notizen in Wiki-Form. Derzeit rudimentär und ungeordnet. Github sc
 * [[LogicProgrammingNotes|LogicProgrammingNotes]]
 * [[MusicNotes|MusicNotes]]
 * [[PythonNotes|PythonNotes]]
+* [[SocialMediaNotes|SocialMediaNotes]]
 * [[VimNotes|VimNotes]]
 * [[WebDesignNotes|WebDesignNotes]]
 
