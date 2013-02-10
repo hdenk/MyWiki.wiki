@@ -12,3 +12,6 @@ Install the [Heroku Toolbelt](http://toolbelt.heroku.com/) on your local worksta
     Enter your Heroku credentials.
     Email: adam@example.com
     Password (typing will be hidden):
+
+Use [Leiningen Template](http://github.com/technomancy/lein-heroku/tree/master/lein-template) for Compojure web apps using Heroku.
+
