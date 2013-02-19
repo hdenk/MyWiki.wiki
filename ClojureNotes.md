@@ -133,6 +133,6 @@ Now, I only wish 1.5 came with as->> macro! Its implemetation is trivial anyway.
 
     (->> [1 2 3] (as->> _ (nth _ 0)))
 
-But wait ... There is no need for as->> because Lambda does solve it, you are just missing the parens around the lambda:
+But wait ... There is no need for as->> because Lambda does solve it ... -> extra parens around the lambda:
 
     (-> [[1 1 1] 2 3] (nth 0) (#(map inc %)))
