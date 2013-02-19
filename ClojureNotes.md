@@ -103,3 +103,33 @@ My takeaway from all this is that we are right to focus on using protocols as th
     => (somefn 9 10 123 45)
     9 10 {123 45} 1 nil 3 0 nil
     nil
+
+### Using Functions ->, ->>, ->as
+
+Note, that as-> is meant to be used as the only threading form. In your example you'd want to replace the initial ->> with as->.
+
+For example, given
+
+    (-> [[1 1 1] 2 3] (nth 0))
+
+I might want to add an operation that doesn't happen to have an adequate signature (sequence functions tend to not be thread-first friendly). You can't just add:
+
+    (-> [[1 1 1] 2 3] (nth 0) (map inc)) ;; fail
+
+And neither can be solved by adding a lambda:
+
+    (-> [[1 1 1] 2 3] (nth 0) #(map inc %)) ;; fail
+
+Clojure 1.5's as->, though, can come to the rescue.
+
+    (-> [[1 1 1] 2 3] (nth 0) (as-> x (map inc x))) ;; cool
+
+Now, I only wish 1.5 came with as->> macro! Its implemetation is trivial anyway.
+
+    (defmacro as->> [name & body]
+      (let [[b v] ((juxt butlast last) body)]
+        `(let [~name ~v]
+           ~@b)))
+
+    (->> [1 2 3] (as->> _ (nth _ 0)))
+
