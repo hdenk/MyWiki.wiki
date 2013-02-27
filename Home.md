@@ -13,6 +13,7 @@ Verschiedene Notizen in Wiki-Form. Derzeit rudimentär und ungeordnet. Github sc
 * [[PythonNotes|PythonNotes]]
 * [[SocialMediaNotes|SocialMediaNotes]]
 * [[VimNotes|VimNotes]]
+* [[VideoNotes|VideoNotes]]
 * [[WebDesignNotes|WebDesignNotes]]
 
 * [[OtherNotes|OtherNotes]]
