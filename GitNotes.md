@@ -2,6 +2,31 @@
 
 Notizen zu Git.
 
+## Keep a forked (github-)repo in sync
+
+Once you have cloned your forked repo, you do need to add a remote pointing to the original like the previous answer said. They like to call it upstream, but it doesn't matter.
+
+    git remote add upstream https://github.com/hdenk/logic-test.git
+
+Then you fetch
+
+    git fetch upstream    
+
+and you'll see the versions available for merging
+
+    From https://github.com/hdenk/logic-test.git
+     * [new branch]      gh-pages   -> upstream/gh-pages
+     * [new branch]      master     -> upstream/master
+
+Then you just need to choose the branch you want to merge in. Mind you these aren't local branches, they are stored under remotes. But provided you don't have a local branch called upstream/master (which is allowed) you should be fine merging with the line below:
+
+    git merge upstream/master
+
+Alternatively you could shortcut the fetch/merge (after the initial fetch at least) with this line: 
+
+    git pull upstream/master
+
+
 ## Sonstiges
 
 ### How do I revert one file to the last commit in git?
