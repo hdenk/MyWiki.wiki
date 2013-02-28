@@ -32,28 +32,28 @@ Finally push the fetched changes to origin
 
 ## Create a Patch and apply it
 
-Clone a forked repository and create a new branch for the fix you have in mind. 
+A, Clone a forked repository and create a new branch for the fix you have in mind. 
 
       https://github.com/hdenk/logic-test.git
       git checkout -b mybranch
 
-2. Create a Patchfile
+B, Create a Patchfile
 
     git format-patch master --stdout > mypatch.patch
 
 This will create a new file mypatch.patch with all changes from the current branch (mybranch) against master. Normally, git would create a separate patch file for each commit, but that's not what we want. All we need is a single patch file ... thatwhy the output ist send via stdout to file. 
 
-3. Transmit the Patchfile to the Receiver
+C, Transmit the Patchfile to the Receiver
 
-4. To review the patchfile the Receiver does
+D, To review the patchfile the Receiver does
 
     git apply --stat mypatch.patch
 
-5. After that he does a simulated Apply to check for Problems (merge-conflicts etc.)
+E, After that he does a simulated Apply to check for Problems (merge-conflicts etc.)
 
    git apply --check mypatch.patch
 
-6. Finally, if the check is ok, the Patch is applied to the upstream repo
+F, Finally, if the check is ok, the Patch is applied to the upstream repo
 
     git am --signoff < mypatch.patch    
 
