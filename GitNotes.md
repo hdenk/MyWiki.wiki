@@ -39,7 +39,7 @@ A, Clone a forked repository and create a new branch for the fix you have in min
 
 B, Create a Patchfile
 
-    git format-patch master --stdout > mypatch.patch
+      git format-patch master --stdout > mypatch.patch
 
 This will create a new file mypatch.patch with all changes from the current branch (mybranch) against master. Normally, git would create a separate patch file for each commit, but that's not what we want. All we need is a single patch file ... thatwhy the output ist send via stdout to file. 
 
@@ -51,7 +51,7 @@ D, To review the patchfile the Receiver does
 
 E, After that he does a simulated Apply to check for Problems (merge-conflicts etc.)
 
-   git apply --check mypatch.patch
+    git apply --check mypatch.patch
 
 F, Finally, if the check is ok, the Patch is applied to the upstream repo
 
