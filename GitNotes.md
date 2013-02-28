@@ -28,7 +28,7 @@ Alternatively you could shortcut the fetch/merge (after the initial fetch at lea
 
 Finally push the fetched changes to origin
 
-    git push origin master
+    git push origin/master
 
 ## Sonstiges
 
