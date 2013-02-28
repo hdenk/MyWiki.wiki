@@ -32,10 +32,10 @@ Finally push the fetched changes to origin
 
 ## Create a Patch and apply it
 
-1. Clone a forked repository and create a new branch for the fix you have in mind. 
+Clone a forked repository and create a new branch for the fix you have in mind. 
 
-    https://github.com/hdenk/logic-test.git
-    git checkout -b mybranch
+      https://github.com/hdenk/logic-test.git
+      git checkout -b mybranch
 
 2. Create a Patchfile
 
