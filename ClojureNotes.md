@@ -10,6 +10,10 @@ Notes on Clojure.
 
 [[defrecord+improvements|http://dev.clojure.org/display/design/defrecord+improvements]]
 
+### Clojure Libs and Namespaces: require, use, import, and ns ###
+
+[[Clojure Libs and Namespaces|http://blog.8thlight.com/colin-jones/2010/12/05/clojure-libs-and-namespaces-require-use-import-and-ns.html]]
+
 ### Use of earmuffs
 
 Use earmuffs only for things intended for rebinding. Don't use a special notation for constants; everything is assumed a constant unless specified otherwise.
