@@ -27,3 +27,12 @@ Notizen und Links zu dem BackupTool Tartarus.
     # Tartarus legt Markierungs-Dateien an, um den 
     # genauen Zeitpunkt der letzten Sicherung festzuhalten
     INCREMENTAL_TIMESTAMP_FILE="/var/spool/tartarus/timestamps/etc"
+
+/usr/local/sbin/backup.sh
+
+    fehlt leider ;(
+
+Eintrag in crontab
+
+    0 6 * * mon-sat /usr/local/sbin/backup.sh -i 
+    0 6 * * sun     /usr/local/sbin/backup.sh
