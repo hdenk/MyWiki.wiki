@@ -30,7 +30,13 @@ Notizen und Links zu dem BackupTool Tartarus.
 
 /usr/local/sbin/backup.sh
 
-    fehlt leider ;(
+    #!/bin/sh
+    # /usr/local/sbin/tartarus-backup.sh
+    # Run all backup profile found in /etc/tartarus/ and pass
+    # command line arguments on to tartarus (e.g. -i)
+    for profile in /etc/tartarus/*.conf; do
+      /usr/sbin/tartarus $* "$profile"
+    done
 
 Eintrag in crontab
 
