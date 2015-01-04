@@ -34,6 +34,7 @@ Notizen und Links zu dem BackupTool Tartarus.
     # /usr/local/sbin/tartarus-backup.sh
     # Run all backup profile found in /etc/tartarus/ and pass
     # command line arguments on to tartarus (e.g. -i)
+    export BACKUP_DIR=some-dir
     for profile in /etc/tartarus/*.conf; do
       /usr/sbin/tartarus $* "$profile"
     done
